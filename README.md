@@ -21,6 +21,15 @@ Yeh application **MERN Stack** (MongoDB, Express.js, React.js, Node.js) ka use k
 
 ---
 
+<div align="center">
+
+# 🎓 Student Record Management System
+### A Premium Full-Stack MERN Application
+
+**👨‍💻 Developed by: Khansa**  <!-- YEH LINE ADD KAREIN -->
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Welcome+to+my+MERN+Stack+Project!;Complete+CRUD+Operations;Form+Validation+%26+Smart+Search;Responsive+UI+with+Bootstrap;Developed+for+Web+Technology+Lab" alt="Typing SVG" />
+
 ## 🚀 Features (Task 1 - Task 7 Coverage)
 
 | Task | Description | Status |
